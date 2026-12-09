@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects — Zuhayr Ahmad Khan</title>
+  <meta name="description" content="Projects by Zuhayr Ahmad Khan: Motorbike Odyssey, a Unity VR showroom for the Meta Quest 2, and TeamOps, a PHP and MySQL team and project portal." />
+  <meta property="og:title" content="Projects — Zuhayr Ahmad Khan" />
+  <meta property="og:description" content="A Unity VR showroom and a PHP/MySQL team portal." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#ffffff" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,700..800&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav">
+    <div class="wrap nav__inner">
+      <a href="index.html" class="nav__logo" aria-label="Home">zk<span>_</span></a>
+      <nav aria-label="Primary">
+        <ul class="nav__links">
+          <li><a href="projects.html" class="active" aria-current="page">Projects</a></li>
+          <li><a href="experience.html">Experience</a></li>
+          <li class="nav__sub"><a href="index.html#education">Education</a></li>
+          <li><a href="index.html#contact" class="nav__cta">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="wrap page-head">
+      <a class="back mono" href="index.html">← Home</a>
+      <p class="eyebrow mono"><span class="pulse"></span> Projects</p>
+      <h1 class="page-head__title">Things I've built.</h1>
+      <p class="page-head__lede">Two projects from my Computer Science degree at the University of Salford: an immersive
+        VR environment in Unity, and a full-stack web portal for organizing teams and their work.</p>
+      <ul class="page-head__jump">
+        <li><a href="#motorbike-odyssey">Motorbike Odyssey</a></li>
+        <li><a href="#teamops">TeamOps Web Portal</a></li>
+      </ul>
+    </section>
+
+    <!-- ================= MOTORBIKE ODYSSEY ================= -->
+    <article class="wrap proj" id="motorbike-odyssey" style="--c: var(--c3)">
+      <div class="proj__hero">
+        <div class="proj__intro">
+          <p class="proj__num mono">01 · Virtual reality</p>
+          <h2 class="proj__title">Motorbike Odyssey</h2>
+          <p class="proj__tagline">An interactive virtual motorbike showroom for motorcycle enthusiasts and anyone
+            curious about biker culture.</p>
+          <dl class="proj__meta">
+            <div><dt class="mono">Platform</dt><dd>Meta Quest 2 · PC</dd></div>
+            <div><dt class="mono">Engine</dt><dd>Unity (XR Interaction Toolkit)</dd></div>
+            <div><dt class="mono">Language</dt><dd>C#</dd></div>
+            <div><dt class="mono">Year</dt><dd>2022</dd></div>
+          </dl>
+          <div class="proj__cta">
+            <a class="btn btn--primary" href="https://github.com/Zuhay/VR-Environment-Motorbike-Odyssey" target="_blank" rel="noopener">View on GitHub ↗</a>
+          </div>
+        </div>
+        <figure class="proj__cover tilt">
+          <button class="shot" data-full="assets/projects/vr-gaze-1.png" aria-label="Enlarge: bike on display with gaze-activated information screen">
+            <img src="assets/projects/vr-gaze-1.png" alt="A motorbike on a display plinth in front of a promotional screen, with a Suzuki information panel beside it" />
+          </button>
+        </figure>
+      </div>
+
+      <section class="proj__block">
+        <h3 class="proj__h">What it does</h3>
+        <div class="feats">
+          <div class="feat">
+            <span class="feat__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </span>
+            <h4>Three ways to move</h4>
+            <p>Keyboard and mouse on PC, Oculus joystick and triggers, or teleporting anywhere on the terrain with a custom reticle that follows the headset.</p>
+          </div>
+          <div class="feat">
+            <span class="feat__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/></svg>
+            </span>
+            <h4>Gaze control</h4>
+            <p>Raycasting from the headset detects which object you're looking at. Look at a bike and its specification panel comes up.</p>
+          </div>
+          <div class="feat">
+            <span class="feat__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M10 9l4 2-4 2z"/></svg>
+            </span>
+            <h4>Video on look</h4>
+            <p>LED displays on the pillars play promotional videos while you look at them, stop when you look away and restart when you look back.</p>
+          </div>
+          <div class="feat">
+            <span class="feat__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 3a8 8 0 0 0-8 8v4h16v-4a8 8 0 0 0-8-8z"/><path d="M4 15h16v3H4z"/></svg>
+            </span>
+            <h4>Collect to unlock</h4>
+            <p>Helmet collectibles are hidden around the ground floor. Collect them all to open the upper floor. Trigger colliders open doors as you walk up.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="proj__block">
+        <h3 class="proj__h">Inside the showroom</h3>
+        <div class="gallery">
+          <figure class="gallery__item gallery__item--wide">
+            <button class="shot" data-full="assets/projects/vr-overview.png" aria-label="Enlarge: showroom overview">
+              <img src="assets/projects/vr-overview.png" alt="Aerial view in the Unity editor of the showroom beside a coastal road, palm trees and office towers" loading="lazy" />
+            </button>
+            <figcaption>The showroom and its surroundings, seen in the Unity editor</figcaption>
+          </figure>
+          <figure class="gallery__item">
+            <button class="shot" data-full="assets/projects/vr-gaze-2.png" aria-label="Enlarge: bike information screen">
+              <img src="assets/projects/vr-gaze-2.png" alt="A digital screen showing a bike's specifications next to the model" loading="lazy" />
+            </button>
+            <figcaption>Specification screens appear when you look at a bike</figcaption>
+          </figure>
+          <figure class="gallery__item">
+            <button class="shot" data-full="assets/projects/vr-led-2.png" aria-label="Enlarge: LED display">
+              <img src="assets/projects/vr-led-2.png" alt="A promotional video playing on an LED display on a showroom pillar" loading="lazy" />
+            </button>
+            <figcaption>Pillar displays play promotional videos while you look at them</figcaption>
+          </figure>
+          <figure class="gallery__item">
+            <button class="shot" data-full="assets/projects/vr-helmets.png" aria-label="Enlarge: helmet collectibles">
+              <img src="assets/projects/vr-helmets.png" alt="Helmet collectibles placed around the showroom floor" loading="lazy" />
+            </button>
+            <figcaption>Helmet collectibles unlock the upper floor</figcaption>
+          </figure>
+          <figure class="gallery__item">
+            <button class="shot" data-full="assets/projects/vr-door-1.png" aria-label="Enlarge: automatic doors">
+              <img src="assets/projects/vr-door-1.png" alt="Automatic glass doors inside the showroom" loading="lazy" />
+            </button>
+            <figcaption>Trigger colliders open the doors as you approach</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="proj__block proj__split">
+        <div>
+          <h3 class="proj__h">Keeping it smooth on a headset</h3>
+          <p class="proj__p">Some of the bike models were over a million triangles, which is far too heavy for a standalone
+            headset. Two optimizations kept the frame rate up:</p>
+          <ul class="checks">
+            <li><b>Level of detail (LOD).</b> A lighter version of each bike replaces the full model as you move further away from it.</li>
+            <li><b>Occlusion culling.</b> Objects the camera can't see aren't rendered.</li>
+          </ul>
+          <ul class="tags">
+            <li>Unity</li><li>C#</li><li>XR Interaction Toolkit</li><li>Oculus Integration</li><li>Raycasting</li><li>LOD</li><li>Occlusion culling</li>
+          </ul>
+        </div>
+        <figure class="gallery__item">
+          <button class="shot" data-full="assets/projects/vr-lod.png" aria-label="Enlarge: LOD levels">
+            <img src="assets/projects/vr-lod.png" alt="One bike model shown at several levels of detail, from the full mesh to a simplified one" loading="lazy" />
+          </button>
+          <figcaption>The LOD levels for one showroom bike</figcaption>
+        </figure>
+      </section>
+    </article>
+
+    <!-- ================= TEAMOPS ================= -->
+    <article class="wrap proj" id="teamops" style="--c: var(--c2)">
+      <div class="proj__hero">
+        <div class="proj__intro">
+          <p class="proj__num mono">02 · Web application</p>
+          <h2 class="proj__title">TeamOps Web Portal</h2>
+          <p class="proj__tagline">A web portal for creating and organizing teams, projects and tasks to reach
+            personal and professional goals.</p>
+          <dl class="proj__meta">
+            <div><dt class="mono">Type</dt><dd>Full-stack web app</dd></div>
+            <div><dt class="mono">Backend</dt><dd>PHP · MySQL (PDO)</dd></div>
+            <div><dt class="mono">Frontend</dt><dd>HTML · Bootstrap · JS</dd></div>
+            <div><dt class="mono">Year</dt><dd>2022</dd></div>
+          </dl>
+          <div class="proj__cta">
+            <a class="btn btn--primary" href="https://github.com/Zuhay/TeamOps-Web-Portal" target="_blank" rel="noopener">View on GitHub ↗</a>
+          </div>
+        </div>
+        <figure class="proj__cover tilt">
+          <button class="shot" data-full="assets/projects/teamops-collab.jpg" aria-label="Enlarge: TeamOps banner">
+            <img src="assets/projects/teamops-collab.jpg" alt="TeamOps banner: Team Collaboration. Members of a team can keep track of their work virtually, anywhere, anytime." />
+          </button>
+        </figure>
+      </div>
+
+      <section class="proj__block">
+        <h3 class="proj__h">What it does</h3>
+        <div class="feats">
+          <div class="feat">
+            <span class="feat__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>
+            </span>
+            <h4>Accounts</h4>
+            <p>Sign up, log in and manage a profile. Passwords are hashed and sessions keep users signed in.</p>
+          </div>
+          <div class="feat">
+            <span class="feat__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M15 20c0-2 1-4 3-4.5 2 .5 3 2.5 3 4.5"/></svg>
+            </span>
+            <h4>Teams &amp; departments</h4>
+            <p>Create teams within an organization, group them into departments, and give members an admin role.</p>
+          </div>
+          <div class="feat">
+            <span class="feat__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><rect x="3" y="4" width="5" height="16" rx="1.5"/><rect x="10" y="4" width="5" height="11" rx="1.5"/><rect x="17" y="4" width="4" height="7" rx="1.5"/></svg>
+            </span>
+            <h4>Projects &amp; tasks</h4>
+            <p>Share projects between users and teams. Break them into work items with start and end dates, effort estimates and comments.</p>
+          </div>
+          <div class="feat">
+            <span class="feat__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/></svg>
+            </span>
+            <h4>Search</h4>
+            <p>Find colleagues and friends to add to your teams.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="proj__block">
+        <h3 class="proj__h">Design</h3>
+        <div class="gallery">
+          <figure class="gallery__item gallery__item--wide">
+            <button class="shot" data-full="assets/projects/teamops-board.jpg" aria-label="Enlarge: task board wireframe">
+              <img src="assets/projects/teamops-board.jpg" alt="Wireframe of a team task board with To Do, In Progress and Done columns" loading="lazy" />
+            </button>
+            <figcaption>Wireframe for the team task board: To Do, In Progress, Done</figcaption>
+          </figure>
+          <figure class="gallery__item">
+            <button class="shot" data-full="assets/projects/teamops-teams.jpg" aria-label="Enlarge: create or join a team">
+              <img src="assets/projects/teamops-teams.jpg" alt="Banner: Create or join a team. Effortlessly search for friends and fellow employees." loading="lazy" />
+            </button>
+            <figcaption>Home page banner for creating and joining teams</figcaption>
+          </figure>
+          <figure class="gallery__item">
+            <button class="shot" data-full="assets/projects/teamops-collab.jpg" aria-label="Enlarge: team collaboration">
+              <img src="assets/projects/teamops-collab.jpg" alt="Banner: Team Collaboration" loading="lazy" />
+            </button>
+            <figcaption>Home page banner for team collaboration</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="proj__block proj__split">
+        <div>
+          <h3 class="proj__h">How it's built</h3>
+          <p class="proj__p">The portal separates data access from presentation: PHP model classes handle the database
+            and <code>.phtml</code> views render the pages.</p>
+          <ul class="checks">
+            <li><b>Relational data model.</b> Users, teams, projects and work items, joined through TeamMember, UserProject and TeamProject tables.</li>
+            <li><b>Safe queries.</b> All database access goes through PDO prepared statements with bound parameters.</li>
+            <li><b>Secure sign-in.</b> Passwords are stored with <code>password_hash</code>, checked with <code>password_verify</code>, and kept signed in with PHP sessions.</li>
+          </ul>
+          <ul class="tags">
+            <li>PHP</li><li>MySQL</li><li>PDO</li><li>HTML5</li><li>CSS3</li><li>Bootstrap</li><li>JavaScript</li>
+          </ul>
+        </div>
+        <figure class="gallery__item">
+          <button class="shot" data-full="assets/projects/teamops-db.png" aria-label="Enlarge: database model">
+            <img src="assets/projects/teamops-db.png" alt="Entity diagram: User, Team, Project and WorkItem tables linked by TeamMember, UserProject and TeamProject relations" loading="lazy" />
+          </button>
+          <figcaption>The database model</figcaption>
+        </figure>
+      </section>
+    </article>
+
+    <section class="wrap section contact contact--compact">
+      <h2 class="proj__more">Want to see more?</h2>
+      <p class="section__lede">My other work is on GitHub, and my professional experience is on its own page.</p>
+      <ul class="socials">
+        <li><a href="https://github.com/Zuhay" target="_blank" rel="noopener">GitHub ↗</a></li>
+        <li><a href="experience.html">Experience &amp; skills →</a></li>
+        <li><a href="index.html#contact">Contact →</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <dialog class="lightbox" id="lightbox" aria-label="Image viewer">
+    <img id="lightboxImg" alt="" />
+    <p id="lightboxCap" class="lightbox__cap"></p>
+    <button class="lightbox__close" id="lightboxClose" aria-label="Close">×</button>
+  </dialog>
+
+  <footer class="footer wrap">
+    <p class="mono">© <span id="year"></span> Zuhayr Ahmad Khan</p>
+    <a class="mono" href="#main">Back to top ↑</a>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+    (function () {
+      const box = document.getElementById('lightbox');
+      const img = document.getElementById('lightboxImg');
+      const cap = document.getElementById('lightboxCap');
+      document.querySelectorAll('.shot').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const inner = btn.querySelector('img');
+          const fig = btn.closest('figure');
+          const fc = fig && fig.querySelector('figcaption');
+          img.src = btn.dataset.full;
+          img.alt = inner ? inner.alt : '';
+          cap.textContent = fc ? fc.textContent : (inner ? inner.alt : '');
+          box.showModal();
+        });
+      });
+      document.getElementById('lightboxClose').addEventListener('click', () => box.close());
+      box.addEventListener('click', e => { if (e.target === box) box.close(); });
+    })();
+  </script>
+</body>
+</html>

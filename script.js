@@ -43,7 +43,7 @@
       if (e.isIntersecting) navLinks.forEach(l => l.classList.toggle('active', l.getAttribute('href') === '#' + e.target.id));
     });
   }, { rootMargin: '-45% 0px -50% 0px' });
-  navLinks.forEach(a => { const s = document.querySelector(a.getAttribute('href')); if (s) spy.observe(s); });
+  navLinks.forEach(a => { const h = a.getAttribute('href'); if (!h.startsWith('#')) return; const s = document.querySelector(h); if (s) spy.observe(s); });
 
   // Reveal on scroll
   const rev = new IntersectionObserver(entries => {
@@ -90,7 +90,7 @@
 
   // Copy email
   const copyBtn = document.getElementById('copyEmail');
-  copyBtn.addEventListener('click', async () => {
+  if (copyBtn) copyBtn.addEventListener('click', async () => {
     try { await navigator.clipboard.writeText(copyBtn.dataset.email); copyBtn.textContent = 'Copied ✓'; }
     catch (e) { copyBtn.textContent = 'Select & copy'; }
     setTimeout(() => (copyBtn.textContent = 'Copy'), 1800);
@@ -538,8 +538,14 @@
     el.addEventListener('focusin', e => { const t = e.target.closest('.tag'); if (t) { paused = true; show(t); } });
     el.addEventListener('focusout', () => { paused = false; });
 
+    let maxHalf = 0, lastW = 0;
     function frame() {
-      const R = el.clientWidth * 0.4;
+      // Keep the widest tag inside the box: radius = half the width minus half the widest tag
+      if (!maxHalf || el.clientWidth !== lastW) {
+        lastW = el.clientWidth;
+        maxHalf = Math.max(...pts.map(p => p.s.offsetWidth)) / 2;
+      }
+      const R = Math.max(80, Math.min(el.clientWidth * 0.4, el.clientWidth / 2 - maxHalf - 6));
       const rx = paused ? 0 : vx, ry = paused ? 0 : vy;
       const cx = Math.cos(rx), sx = Math.sin(rx), cy = Math.cos(ry), sy = Math.sin(ry);
       pts.forEach(p => {
@@ -562,16 +568,16 @@
   }
 
   /* ---------- Boot ---------- */
-  initSphere();
+  if (document.getElementById('sphere')) initSphere();
   function webglOK() {
     try { const c = document.createElement('canvas'); return !!(c.getContext('webgl') || c.getContext('experimental-webgl')); }
     catch (e) { return false; }
   }
   if (hasThree && webglOK()) {
-    initHero();
-    initChart();
-  } else {
+    if (document.getElementById('heroCanvas')) initHero();
+    if (document.getElementById('chartStage')) initChart();
+  } else if (document.getElementById('chartStage')) {
     document.getElementById('chartStage').innerHTML =
-      '<p class="mono" style="padding:24px;color:var(--muted)">3D view needs WebGL. The breakdown is in the Experience section above.</p>';
+      '<p class="mono" style="padding:24px;color:var(--muted)">3D view needs WebGL. The breakdown is in the role cards above.</p>';
   }
 })();

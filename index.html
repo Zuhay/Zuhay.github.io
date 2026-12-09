@@ -23,10 +23,9 @@
       <a href="#top" class="nav__logo" aria-label="Home">zk<span>_</span></a>
       <nav aria-label="Primary">
         <ul class="nav__links">
-          <li><a href="#experience">Experience</a></li>
-          <li><a href="#data">Data</a></li>
-          <li><a href="#skills">Skills</a></li>
-          <li><a href="#education">Education</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="experience.html">Experience</a></li>
+          <li class="nav__sub"><a href="#education">Education</a></li>
           <li><a href="#contact" class="nav__cta">Contact</a></li>
         </ul>
       </nav>
@@ -53,7 +52,6 @@
           <a class="btn btn--primary" href="mailto:zuhayrkhan3199@gmail.com">Email me</a>
           <a class="btn" href="Zuhayr Khan.pdf" target="_blank" rel="noopener">Résumé ↗</a>
         </div>
-        <p class="hero__loc mono">Waukee, IA · open to remote &amp; relocation</p>
       </div>
       <a href="#stats" class="scroll-hint mono" aria-label="Scroll down">scroll<span></span></a>
     </section>
@@ -69,7 +67,8 @@
         <span class="stat__num"><span data-count="10">0</span>%</span>
         <span class="stat__unit mono">alert noise</span>
         <span class="stat__label">fewer low-value alerts after re-tuning monitoring thresholds</span>
-      </div>
+      </div>
+
     </section>
 
     <!-- ================= PIPELINE (3D) ================= -->
@@ -99,128 +98,41 @@
       </figure>
     </section>
 
-    <!-- ================= EXPERIENCE ================= -->
-    <section class="wrap section" id="experience">
+    <!-- ================= PROJECTS ================= -->
+    <section class="wrap section" id="projects">
       <header class="section__head">
         <span class="section__num mono">02</span>
-        <h2>Experience</h2>
+        <h2>Projects</h2>
       </header>
-
-      <div class="jobs">
-        <article class="job tilt reveal" style="--c: var(--c1)">
-          <div class="job__top">
-            <div>
-              <p class="job__date mono">Aug 2024 — Sep 2026 · Chicago, IL</p>
-              <h3>DevOps / Platform Engineer</h3>
-              <p class="job__co">Options Clearing Corporation</p>
-              <p class="job__summary">Supported enterprise Java applications in production, working between application developers and infrastructure engineers.</p>
-            </div>
-            <div class="job__ring" style="--p: 53"><span class="mono">25<small>mo</small></span></div>
-          </div>
-          <ul class="job__list">
-            <li>Maintained and improved CI/CD in <b>Jenkins, GitHub Actions and Harness</b>, making builds, deployments and releases more consistent across environments.</li>
-            <li>Automated provisioning and configuration with <b>Terraform and Ansible</b>, reducing manual operational work.</li>
-            <li>Troubleshot containerized apps on <b>Docker, Kubernetes and Rancher</b>: failed deploys, health checks, resource limits and Linux issues.</li>
-            <li>Diagnosed production issues with <b>Splunk, CloudWatch, Grafana and LogicMonitor</b>, then implemented corrective fixes.</li>
-            <li>Re-tuned monitoring thresholds to prioritize actionable signals, cutting low-value alerts by <b>10%</b>.</li>
-            <li>Wrote Python and Bash automation for health checks, log analysis, certificate validation and backup verification.</li>
-            <li>Documented technical solutions and repeatable deployment and troubleshooting approaches.</li>
-          </ul>
-        </article>
-
-        <article class="job tilt reveal" style="--c: var(--c2)">
-          <div class="job__top">
-            <div>
-              <p class="job__date mono">Feb 2023 — Aug 2024 · Chicago, IL</p>
-              <h3>Cloud and Site Reliability Engineer</h3>
-              <p class="job__co">FDM Group</p>
-              <p class="job__summary">Kept enterprise applications available across AWS, Azure and Linux, from infrastructure through the Java application layer.</p>
-            </div>
-            <div class="job__ring" style="--p: 38"><span class="mono">18<small>mo</small></span></div>
-          </div>
-          <ul class="job__list">
-            <li>Supported enterprise apps across <b>AWS, Azure and Linux</b>: availability, configuration, connectivity and performance.</li>
-            <li>Investigated Java runtime errors, container startup failures and deployment inconsistencies on <b>Docker and Kubernetes</b>, coordinating fixes with development teams.</li>
-            <li>Troubleshot <b>PostgreSQL and MySQL</b> connectivity and performance with app and infra teams.</li>
-            <li>Automated health checks, log rotation, disk cleanup and patch validation with Python and Bash.</li>
-            <li>Monitored applications and infrastructure with Splunk, CloudWatch and Grafana to support incident resolution.</li>
-            <li>Supported releases through Jenkins and GitHub; provisioned infrastructure with Terraform and Ansible.</li>
-          </ul>
-        </article>
-
-        <article class="job tilt reveal" style="--c: var(--c3)">
-          <div class="job__top">
-            <div>
-              <p class="job__date mono">Dec 2020 — Mar 2021 · Manchester, UK</p>
-              <h3>Software Engineer</h3>
-              <p class="job__co">First Central Group</p>
-            </div>
-            <div class="job__ring" style="--p: 9"><span class="mono">4<small>mo</small></span></div>
-          </div>
-          <ul class="job__list">
-            <li>Built and maintained backend enterprise applications in <b>Java</b> with OOP principles and Agile practices.</li>
-            <li>Built reusable components and features for business requirements, with attention to maintainability.</li>
-            <li>Debugged Java application behavior and validated fixes with QA engineers.</li>
-            <li>Contributed to REST integrations, code reviews, testing and releases across the SDLC.</li>
-          </ul>
-        </article>
+      <p class="section__lede">A virtual-reality showroom built in Unity and a PHP web portal for running teams and projects.</p>
+      <div class="pteasers">
+        <a class="pteaser tilt reveal" href="projects.html#motorbike-odyssey" style="--c: var(--c3)">
+          <span class="pteaser__img"><img src="assets/projects/vr-gaze-1.png" alt="Motorbike on a display plinth in the virtual showroom" loading="lazy" /></span>
+          <span class="pteaser__body">
+            <span class="pteaser__kicker mono">VR · Unity · C#</span>
+            <span class="pteaser__title">Motorbike Odyssey</span>
+            <span class="pteaser__text">A virtual motorbike showroom for the Meta Quest 2.</span>
+          </span>
+        </a>
+        <a class="pteaser tilt reveal" href="projects.html#teamops" style="--c: var(--c2)">
+          <span class="pteaser__img"><img src="assets/projects/teamops-collab.jpg" alt="TeamOps team collaboration banner" loading="lazy" /></span>
+          <span class="pteaser__body">
+            <span class="pteaser__kicker mono">Web · PHP · MySQL</span>
+            <span class="pteaser__title">TeamOps Web Portal</span>
+            <span class="pteaser__text">Create and organise teams, projects and tasks.</span>
+          </span>
+        </a>
       </div>
-    </section>
-
-    <!-- ================= 3D DATA ================= -->
-    <section class="wrap section" id="data">
-      <header class="section__head">
-        <span class="section__num mono">03</span>
-        <h2>Experience at a glance</h2>
-      </header>
-      <p class="section__lede">
-        Each block is one role. <b>Length</b> is time in the role (months).
-        <b>Height</b> is the number of distinct tools and technologies I worked with there.
-        Drag to rotate, and hover a block for details.
-      </p>
-
-      <div class="viz">
-        <div class="viz__stage" id="chartStage">
-          <canvas id="chartCanvas" aria-label="3D bar chart of roles by duration and number of technologies"></canvas>
-          <div class="viz__labels" id="chartLabels" aria-hidden="true"></div>
-          <p class="viz__hint mono">⟲ drag to rotate</p>
-        </div>
-        <aside class="viz__panel" id="chartPanel">
-          <p class="mono viz__kicker">Selected role</p>
-          <h3 id="vpTitle">DevOps / Platform Engineer</h3>
-          <p class="viz__co" id="vpCo">Options Clearing Corporation</p>
-          <dl class="viz__metrics">
-            <div><dt class="mono">Months</dt><dd id="vpMonths">25</dd></div>
-            <div><dt class="mono">Technologies</dt><dd id="vpTools">18</dd></div>
-          </dl>
-          <ul class="tags tags--small" id="vpTags"></ul>
-          <div class="viz__legend" id="chartLegend"></div>
-        </aside>
-      </div>
-    </section>
-
-    <!-- ================= SKILLS ================= -->
-    <section class="wrap section" id="skills">
-      <header class="section__head">
-        <span class="section__num mono">04</span>
-        <h2>Also in my toolkit</h2>
-      </header>
-      <div class="skills">
-        <div class="sphere" id="sphere" role="group" aria-label="Skills. Select one to see where I used it."></div>
-        <aside class="skill-panel" id="skillPanel" aria-live="polite">
-          <p class="skill-panel__kicker" id="spKicker">Skills</p>
-          <h3 class="skill-panel__name" id="spName">Hover over a skill</h3>
-          <p class="skill-panel__text" id="spText">Each tag on the sphere shows what I used it for and where. Drag the sphere to spin it, or tap a tag on a phone.</p>
-          <p class="skill-panel__label" id="spWhereLabel" hidden>Where</p>
-          <ul class="skill-panel__where" id="spWhere"></ul>
-        </aside>
+      <div class="section__more">
+        <a class="btn btn--primary" href="projects.html">All projects →</a>
+        <a class="btn" href="experience.html">Experience &amp; skills →</a>
       </div>
     </section>
 
     <!-- ================= EDUCATION ================= -->
     <section class="wrap section" id="education">
       <header class="section__head">
-        <span class="section__num mono">05</span>
+        <span class="section__num mono">03</span>
         <h2>Education &amp; Certification</h2>
       </header>
       <div class="edu">
@@ -247,7 +159,7 @@
     <!-- ================= CONTACT ================= -->
     <section class="wrap section contact" id="contact">
       <header class="section__head">
-        <span class="section__num mono">06</span>
+        <span class="section__num mono">04</span>
         <h2>Hiring for a DevOps, platform or SRE role?</h2>
       </header>
       <p class="section__lede">
