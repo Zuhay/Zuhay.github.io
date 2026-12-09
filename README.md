@@ -112,7 +112,7 @@ vanilla JavaScript and [Three.js](https://threejs.org/).
 | **3D & motion** | [Three.js r128](https://threejs.org/) for the hero, delivery loop and chart; CSS 3D for the tilt cards and skills sphere |
 | **Type** | <kbd>Space Grotesk</kbd> · <kbd>Archivo</kbd> · <kbd>JetBrains Mono</kbd> |
 | **Accessibility** | Skip link, keyboard-focusable skills, `prefers-reduced-motion` support, screen-reader text for the 3D scenes |
-| **Hosting** | GitHub Pages: push to `main` and it's live |
+| **Hosting** | GitHub Pages |
 
 ## ✦ Run it locally
 
